@@ -1,0 +1,10 @@
+A forward proxy is an intermediary server that sits between a client (user) and the internet. When a client makes a request to a website, the request goes to the forward proxy first, which then forwards the request to the destination server. 
+jscape
+jscape
+ +3
+Key Aspects:
+Purpose: Privacy, filtering, and bypassing restrictions.
+Visibility: The website sees the IP address of the forward proxy, not the client.
+Use Cases: Corporate, school, or home networks to block malicious or non-work-related sites. 
+YouTube
+YouTube
